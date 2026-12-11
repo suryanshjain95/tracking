@@ -19,8 +19,8 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title("◈ BIO-METRIC, GESTURE & OBJECT HUD // LIVE FEED")
-st.caption("GREEN VECTOR MESH • 21-PT HAND TELEMETRY • EMOTION CUES • YOLO OBJECT SCAN")
+#st.title("◈ BIO-METRIC, GESTURE & OBJECT HUD // LIVE FEED")
+#st.caption("GREEN VECTOR MESH • 21-PT HAND TELEMETRY • EMOTION CUES • YOLO OBJECT SCAN")
 
 # Sidebar HUD Controls
 st.sidebar.header("HUD Controls")
